@@ -1,0 +1,22 @@
+body{
+    background-color: #fffdc0;
+}
+
+h1{
+    background-color: #b9d7a1;
+    padding: 5px 10px;          /* Espaçamento ao redor do texto */
+    border-radius: 5px;
+    display: inline-block;      /* Garante que o fundo se ajuste apenas ao texto */
+}
+
+.cards-container {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 8px;  /* Adiciona espaço entre os cards */
+    flex-wrap: wrap; /* Garante que os cards "quebrem" para a próxima linha se necessário */
+    background-color: #fffdc0;
+}
+
+.card {
+    width: 14rem;
+}

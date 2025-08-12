@@ -1,0 +1,11 @@
+CREATE DATABASE projeto_php;
+
+USE projeto_php;
+
+CREATE TABLE `usuarios` (
+  `id` INT(11) NOT NULL AUTO_INCREMENT,
+  `nome` VARCHAR(255) NOT NULL,
+  `email` VARCHAR(255) NOT NULL UNIQUE,
+  `senha` VARCHAR(255) NOT NULL,
+  PRIMARY KEY (`id`)
+);
